@@ -1550,7 +1550,7 @@ async function confirmarImport(){
   for(const row of rows){
     S.importProgress.current++
     render()
-    const{error}=await sb.auth.signUp({email:row.email,password:'Avantex2026!',options:{data:{nombre:row.nombre,rol:row.rol,zona:row.zona||null}}})
+    const{error}=await sb.auth.signUp({email:row.email,password:'Limpifex2027!',options:{data:{nombre:row.nombre,rol:row.rol,zona:row.zona||null}}})
     if(error){
       S.importProgress.fail++
       S.importProgress.log.push({email:row.email,ok:false,msg:error.message})
@@ -1606,7 +1606,7 @@ function pUsuarios(){
     '</div>':'')+
     (S.importPreview?'<div class="card" style="margin-bottom:20px;border-left:3px solid #7C3AED">'+
     '<div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px">'+
-    '<div><div class="ct">Vista previa — '+S.importPreview.length+' usuarios a importar</div><div style="font-size:12px;color:var(--g600);margin-top:2px">Contraseña temporal: <strong>Avantex2026!</strong></div></div>'+
+    '<div><div class="ct">Vista previa — '+S.importPreview.length+' usuarios a importar</div><div style="font-size:12px;color:var(--g600);margin-top:2px">Contraseña temporal: <strong>Limpifex2027!</strong></div></div>'+
     '<div style="display:flex;gap:8px"><button class="btn btn-n" onclick="confirmarImport()">✓ Confirmar importación</button><button class="btn" onclick="S.importPreview=null;render()">Cancelar</button></div>'+
     '</div>'+
     '<div style="overflow-x:auto"><table><thead><tr><th>#</th><th>Nombre</th><th>Email</th><th>Rol</th><th>Zona</th></tr></thead><tbody>'+
